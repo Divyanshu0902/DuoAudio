@@ -18,7 +18,7 @@
   <a href="https://github.com/Divyanshu0902/DuoAudio/releases/latest"><b>Download Installer (.exe)</b></a> •
   <a href="#-desktop-application-interface">App Interface</a> •
   <a href="#-how-dual-audio-streams-together">How It Works</a> •
-  <a href="#-architecture--tech-stack">Architecture</a> •
+  <a href="#-architecture-tech-stack">Architecture</a> •
   <a href="#-quick-start">Quick Start</a>
 </p>
 
